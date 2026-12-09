@@ -20,7 +20,6 @@ The architectural question is where reuse stops helping. Shared publishing mecha
 ### Public code you can inspect
 
 - **[SEO/GEO Frog](https://github.com/flyptkarsh/seo-geo-frog):** an open-source Chrome side-panel auditor for SEO, structured data, AI-search signals, speed, and JavaScript diagnostics. Inspect the evidence model, navigation-race handling, regression tests, and [contribution workflow](https://github.com/flyptkarsh/seo-geo-frog/blob/main/CONTRIBUTING.md). [Explore the product](https://6767publishing.com/seo-geo-frog).
-- **[Drive Doc Intel](https://github.com/flyptkarsh/drive-doc-intel):** a document-intelligence prototype connecting Drive documents, structured extraction, PostgreSQL, and source-linked queries. Its architecture decisions, SQL guard tests, and database integration tests show the engineering boundaries; the README also states the extraction-evaluation and live-API validation limitations.
 - **[Split Flap](https://github.com/flyptkarsh/split-flap):** an MIT-licensed TypeScript display component with a plain-JavaScript API, themes, and reduced-motion behavior. Documented framework, Chrome, and iOS/WebView examples show integration approaches, rather than a verified cross-platform test matrix.
 
 ### 67 Lnk: a small interface with a publishing system behind it
