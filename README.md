@@ -40,7 +40,7 @@ The publications share one platform: a single Go API and PostgreSQL database beh
 
 | Product | Platform | Focus |
 |---|---|---|
-| [Hi Energy Rocket](https://chromewebstore.google.com/detail/hi-energy-rocket/ckilomnbielchallccjmgomchhkjccdf) | Chrome extension | Built for Hi Energy AI, an affiliate intelligence platform |
+| [Hi Energy AI](https://chromewebstore.google.com/detail/hi-energy-rocket/ckilomnbielchallccjmgomchhkjccdf) | Chrome extension | Built for Hi Energy AI: affiliate programs, live deals and deep links on the sites you visit |
 
 ## Open source
 
