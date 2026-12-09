@@ -36,6 +36,12 @@ The publications share one platform: a single Go API and PostgreSQL database beh
 | [Overhead Flights](https://chromewebstore.google.com/detail/overhead-flights/epjlljgiolofjndmicfenieidpepkjbe) | Chrome extension | The aircraft nearest you on a split-flap board ([overview](https://6767publishing.com/overhead-flights)) |
 | [67 Lnk](https://67lnk.com/) | Web | Customizable link pages for creators and professionals ([example](https://67lnk.com/6767link/patrick-karsh)) |
 
+### Built for other companies
+
+| Product | Platform | Focus |
+|---|---|---|
+| [Hi Energy Rocket](https://chromewebstore.google.com/detail/hi-energy-rocket/ckilomnbielchallccjmgomchhkjccdf) | Chrome extension | Built for Hi Energy AI, an affiliate intelligence platform |
+
 ## Open source
 
 - **[SEO/GEO Frog](https://github.com/flyptkarsh/seo-geo-frog)**: a Chrome side-panel auditor. Core audits run locally, and each finding is presented with the evidence behind it.
