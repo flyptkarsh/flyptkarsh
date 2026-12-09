@@ -2,7 +2,7 @@
 
 **Founder of [6767 Publishing](https://6767publishing.com/), New York.**
 
-6767 Publishing operates a portfolio of eight specialist travel and news publications, a link-page product for creators, and open-source browser tools. I lead product, architecture and engineering across the portfolio.
+6767 Publishing operates a portfolio of eight specialist travel and news publications, an iOS app, three Chrome extensions, and a link-page product for creators. I lead product, architecture and engineering across the portfolio.
 
 The publications share one platform: a single Go API and PostgreSQL database behind a separate Next.js frontend for each brand. New publications launch on infrastructure that already exists, and every improvement to the platform reaches all of them. The approach is described in [Eight sites, one Go API](https://patrickkarsh.hashnode.dev/eight-sites-one-go-api-how-i-structure-6767-publishing).
 
@@ -26,12 +26,15 @@ The publications share one platform: a single Go API and PostgreSQL database beh
 | [567 Business](https://www.567business.com/) | Business news and a [startup funding directory](https://www.567business.com/funding) of investors, grants and accelerators |
 | [567 Movies](https://www.567movies.com/) | Film coverage and box office data |
 
-### Products
+### Apps and browser extensions
 
-| Product | Focus |
-|---|---|
-| [67 Lnk](https://67lnk.com/) | Customizable link pages for creators and professionals ([example](https://67lnk.com/6767link/patrick-karsh)) |
-| [SEO/GEO Frog](https://6767publishing.com/seo-geo-frog) | Chrome extension for auditing SEO, structured data and AI-search readiness |
+| Product | Platform | Focus |
+|---|---|---|
+| [Lounge Frog for iOS](https://apps.apple.com/us/app/lounge-frog/id6820185411) | iPhone and iPad | The lounge directory as a native app ([overview](https://6767publishing.com/lounge-frog-app)) |
+| [Lounge Frog for Chrome](https://chromewebstore.google.com/detail/lounge-frog/geakkbbaekmnfljjobfccdmincldalco) | Chrome extension | Airport lounges and seat maps beside a flight search ([overview](https://6767publishing.com/lounge-frog-extension)) |
+| [SEO/GEO Frog](https://chromewebstore.google.com/detail/seogeo-frog/gelomjchfbcdggifnmebalieefihegcp) | Chrome extension | Audits SEO, structured data and AI-search readiness ([overview](https://6767publishing.com/seo-geo-frog)) |
+| [Overhead Flights](https://chromewebstore.google.com/detail/overhead-flights/epjlljgiolofjndmicfenieidpepkjbe) | Chrome extension | The aircraft nearest you on a split-flap board ([overview](https://6767publishing.com/overhead-flights)) |
+| [67 Lnk](https://67lnk.com/) | Web | Customizable link pages for creators and professionals ([example](https://67lnk.com/6767link/patrick-karsh)) |
 
 ## Open source
 
