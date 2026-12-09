@@ -1,42 +1,54 @@
 # Patrick Karsh
 
-**Founder at [6767 Publishing](https://6767publishing.com/). I build products from the user’s first question through the software that makes the answer useful.**
+**Founder of [6767 Publishing](https://6767publishing.com/), New York.**
 
-My work connects product definition, application architecture, data models, and delivery. I build web applications, APIs, browser extensions, and interfaces for AI assistants. I focus on decisions that let a product keep improving after its first release.
+6767 Publishing operates a portfolio of eight specialist travel and news publications, a link-page product for creators, and open-source browser tools. I lead product, architecture and engineering across the portfolio.
 
-## What I’m building
+The publications share one platform: a single Go API and PostgreSQL database behind a separate Next.js frontend for each brand. New publications launch on infrastructure that already exists, and every improvement to the platform reaches all of them. The approach is described in [Eight sites, one Go API](https://patrickkarsh.hashnode.dev/eight-sites-one-go-api-how-i-structure-6767-publishing).
 
-### 6767 Publishing: eight publications, shared infrastructure
+## Portfolio
 
-A network of specialist travel tools and news products. The platform combines separate Next.js frontends with a shared Go API and PostgreSQL, while keeping each publication’s domain rules explicit.
+### Travel
 
-- **Travel research:** [Lounge Frog](https://www.loungefrog.com/) for airport lounges and access; [Cruises Frog](https://www.cruisesfrog.com/) for ships, deck plans and ports; [Points Frog](https://www.pointsfrog.com/) for rewards and calculators; [Seats Frog](https://www.seatsfrog.com/) for aircraft layouts; and [Stays Frog](https://www.staysfrog.com/) for cities and neighborhoods.
-- **News and data:** [567politics](https://www.567politics.com/), [567 Business](https://www.567business.com/), and [567 Movies](https://www.567movies.com/). The [startup funding directory](https://www.567business.com/funding) connects founders with sourced investor, grant, and accelerator profiles.
+| Publication | Focus |
+|---|---|
+| [Lounge Frog](https://www.loungefrog.com/) | Airport lounge directory: ratings, and which cards, programs and airline statuses grant access |
+| [Cruises Frog](https://www.cruisesfrog.com/) | Cruise lines, ships, deck plans and ports |
+| [Points Frog](https://www.pointsfrog.com/) | Rewards programs, point valuations and calculators |
+| [Seats Frog](https://www.seatsfrog.com/) | Aircraft seat maps and layouts |
+| [Stays Frog](https://www.staysfrog.com/) | Cities and neighborhoods for travelers choosing where to stay |
 
-[Read the platform architecture case study](https://patrickkarsh.hashnode.dev/eight-sites-one-go-api-how-i-structure-6767-publishing).
+### News and data
 
-The architectural question is where reuse stops helping. Shared publishing mechanics belong together; lounge eligibility, a political position, and a film’s source ratings need their own models.
+| Publication | Focus |
+|---|---|
+| [567politics](https://www.567politics.com/) | Political news, elections and profiles |
+| [567 Business](https://www.567business.com/) | Business news and a [startup funding directory](https://www.567business.com/funding) of investors, grants and accelerators |
+| [567 Movies](https://www.567movies.com/) | Film coverage and box office data |
 
-### Public code you can inspect
+### Products
 
-- **[SEO/GEO Frog](https://github.com/flyptkarsh/seo-geo-frog):** an open-source Chrome side-panel auditor for SEO, structured data, AI-search signals, speed, and JavaScript diagnostics. Inspect the evidence model, navigation-race handling, regression tests, and [contribution workflow](https://github.com/flyptkarsh/seo-geo-frog/blob/main/CONTRIBUTING.md). [Explore the product](https://6767publishing.com/seo-geo-frog).
-- **[Split Flap](https://github.com/flyptkarsh/split-flap):** an MIT-licensed TypeScript display component with a plain-JavaScript API, themes, and reduced-motion behavior. Documented framework, Chrome, and iOS/WebView examples show integration approaches, rather than a verified cross-platform test matrix.
+| Product | Focus |
+|---|---|
+| [67 Lnk](https://67lnk.com/) | Customizable link pages for creators and professionals ([example](https://67lnk.com/6767link/patrick-karsh)) |
+| [SEO/GEO Frog](https://6767publishing.com/seo-geo-frog) | Chrome extension for auditing SEO, structured data and AI-search readiness |
 
-### 67 Lnk: a small interface with a publishing system behind it
+## Open source
 
-[67 Lnk](https://67lnk.com/) helps creators and professionals organize their work on a customizable link page. The interesting decisions include preserving edits across sessions, keeping scheduled links consistent, and giving the studio and assistant interfaces the same publishing rules. [My own page](https://67lnk.com/6767link/patrick-karsh) is a working example.
+- **[SEO/GEO Frog](https://github.com/flyptkarsh/seo-geo-frog)**: a Chrome side-panel auditor. Core audits run locally, and each finding is presented with the evidence behind it.
+- **[split-flap](https://github.com/flyptkarsh/split-flap)**: a dependency-free, MIT-licensed split-flap display component, shown below. A related board runs in production on [Seats Frog](https://www.seatsfrog.com/flights-overhead).
+- **[Cracking the Coding Interview: Ruby solutions](https://github.com/flyptkarsh/Cracking-The-Coding-Interview-Ruby-Solutions)**: a long-running reference repository.
 
-## How I work
+[![Split-flap departures board changing destinations](https://raw.githubusercontent.com/flyptkarsh/split-flap/main/docs/demo-black.gif)](https://github.com/flyptkarsh/split-flap)
 
-- **Start with a complete workflow.** Define the user’s next useful action before expanding the feature list.
-- **Make boundaries deliberate.** Decide what the shared platform owns, what the domain owns, and how clients can evolve.
-- **Keep claims attached to evidence.** Distinguish observed, estimated, unavailable, and stale information in the product.
-- **Make maintenance visible.** Explain tradeoffs, document setup, and use checks that target the behavior a change could break.
+## Operating principles
 
-My toolkit includes Go, TypeScript/Next.js, Ruby/Rails, PostgreSQL, Chrome extension APIs, and MCP. I choose the boundary and contract before the tool.
+- **Shared platform, distinct products.** Publishing mechanics are built once; each publication keeps its own domain model.
+- **Evidence before claims.** Data is sourced and dated, and the products show when it was last checked.
+- **Complete workflows first.** Each release finishes something a reader can use before the feature list grows.
 
-## Engineering notes and conversations
+**Technology:** Go, TypeScript and Next.js, PostgreSQL, Swift, Ruby on Rails, Chrome extension APIs, Model Context Protocol (MCP).
 
-I write about the decisions behind these products on [Hashnode](https://patrickkarsh.hashnode.dev/) and [Medium](https://patrickkarsh.medium.com/), including the [public API and assistant interfaces at Hi Energy AI](https://app.hienergy.ai/api_documentation).
+## Contact
 
-For product partnerships, technical collaboration, or a conversation about what I’m building, find me on [LinkedIn](https://www.linkedin.com/in/patrickarsh/) or use [my project and contact page](https://67lnk.com/6767link/patrick-karsh).
+For partnership, investment and press enquiries, reach me on [LinkedIn](https://www.linkedin.com/in/patrickarsh/) or through [my contact page](https://67lnk.com/6767link/patrick-karsh). I write about product and engineering decisions on [Hashnode](https://patrickkarsh.hashnode.dev/) and [Medium](https://patrickkarsh.medium.com/).
