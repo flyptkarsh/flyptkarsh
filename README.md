@@ -2,41 +2,76 @@
 
 **Founder of [6767 Publishing](https://6767publishing.com/), New York.**
 
-6767 Publishing operates a portfolio of eight specialist travel and news publications, an iOS app, three Chrome extensions, and a link-page product for creators. I lead product, architecture and engineering across the portfolio.
+6767 Publishing operates nine specialist publications and guides, an iOS app, three Chrome extensions, AI assistant services, and 67 Lnk for creators. I lead product, architecture and engineering across the portfolio. [Explore all our services](https://6767publishing.com/services).
 
-The publications share one platform: a single Go API and PostgreSQL database behind a separate Next.js frontend for each brand. New publications launch on infrastructure that already exists, and every improvement to the platform reaches all of them. The approach is described in [Eight sites, one Go API](https://patrickkarsh.hashnode.dev/eight-sites-one-go-api-how-i-structure-6767-publishing).
+The publications share one platform: a single Go API and PostgreSQL database behind a separate Next.js frontend for each brand. New publications launch on infrastructure that already exists, and improvements to the shared platform can reach every publication. I described the architecture in [Eight sites, one Go API](https://patrickkarsh.hashnode.dev/eight-sites-one-go-api-how-i-structure-6767-publishing).
 
 ## Portfolio
 
-### Travel
+### Websites
 
-| Publication | Focus |
-|---|---|
-| [Lounge Frog](https://www.loungefrog.com/) | Airport lounge directory: ratings, and which cards, programs and airline statuses grant access |
-| [Cruises Frog](https://www.cruisesfrog.com/) | Cruise lines, ships, deck plans and ports |
-| [Points Frog](https://www.pointsfrog.com/) | Rewards programs, point valuations and calculators |
-| [Seats Frog](https://www.seatsfrog.com/) | Aircraft seat maps and layouts |
-| [Stays Frog](https://www.staysfrog.com/) | Cities and neighborhoods for travelers choosing where to stay |
+Product names open the official 6767 Publishing overview; the final column opens the live website.
 
-### News and data
-
-| Publication | Focus |
-|---|---|
-| [567politics](https://www.567politics.com/) | Political news, elections and profiles |
-| [567 Business](https://www.567business.com/) | Business news and a [startup funding directory](https://www.567business.com/funding) of investors, grants and accelerators |
-| [567 Movies](https://www.567movies.com/) | Film coverage and box office data |
+| Website | Focus | Live website |
+|---|---|---|
+| [567politics](https://6767publishing.com/sites/567-politics) | Political reporting, elections, sourced profiles and country comparisons | [567politics.com](https://www.567politics.com/) |
+| [567 Business](https://6767publishing.com/sites/567-business) | Business reporting and a startup funding directory | [567business.com](https://www.567business.com/) |
+| [567 Movies](https://6767publishing.com/sites/567-movies) | Films, television, streaming and box-office reporting | [567movies.com](https://www.567movies.com/) |
+| [Lounge Frog](https://6767publishing.com/sites/lounge-frog) | Airport lounges, ratings and access through cards, memberships and airline status | [loungefrog.com](https://www.loungefrog.com/) |
+| [Cruises Frog](https://6767publishing.com/sites/cruises-frog) | Cruise lines, ships, deck plans, cabins and ports | [cruisesfrog.com](https://www.cruisesfrog.com/) |
+| [Points Frog](https://6767publishing.com/sites/points-frog) | Rewards programs, points valuations, calculators and transfer bonuses | [pointsfrog.com](https://www.pointsfrog.com/) |
+| [Seats Frog](https://6767publishing.com/sites/seats-frog) | Published aircraft seat maps, layouts and seat notes | [seatsfrog.com](https://www.seatsfrog.com/) |
+| [Stays Frog](https://6767publishing.com/sites/stays-frog) | Cities, neighborhoods and reviewed hotels for planning a stay | [staysfrog.com](https://www.staysfrog.com/) |
+| [Ivy Arcanas](https://6767publishing.com/sites/ivy-arcanas) | Rider-Waite tarot meanings, learning guides and readings | [ivyarcanas.com](https://www.ivyarcanas.com/) |
+| [67 Lnk](https://6767publishing.com/sites/67-lnk) | Customizable link-in-bio pages, creator profiles and assistant tools | [67lnk.com](https://67lnk.com/) |
 
 ### Apps and browser extensions
 
-| Product | Platform | Focus |
+These are 6767 Publishing’s owned apps and extensions. Product names link to features and setup; official store links are separate.
+
+| Product | Platform | Focus | Official download |
+|---|---|---|---|
+| [Lounge Frog for iOS](https://6767publishing.com/lounge-frog-app) | iPhone & iPad app | Native lounge, cruise and points research | [App Store](https://apps.apple.com/us/app/lounge-frog/id6820185411) |
+| [Travel Frog](https://6767publishing.com/lounge-frog-extension) | Chrome extension | Lounges, seats, ships, stays, points and Ask Frog beside your booking page | [Chrome Web Store](https://chromewebstore.google.com/detail/travel-frog/geakkbbaekmnfljjobfccdmincldalco) |
+| [Overhead Flights](https://6767publishing.com/overhead-flights) | Chrome extension | The aircraft nearest you on a split-flap board | [Chrome Web Store](https://chromewebstore.google.com/detail/overhead-flights/epjlljgiolofjndmicfenieidpepkjbe) |
+| [SEO/GEO Frog](https://6767publishing.com/seo-geo-frog) | Chrome extension | SEO, accessibility, performance and AI-search diagnostics | [Chrome Web Store](https://chromewebstore.google.com/detail/seogeo-frog/gelomjchfbcdggifnmebalieefihegcp) |
+
+### AI assistant services
+
+Connect to public research through ChatGPT, Claude or another compatible MCP assistant, or manage a 67 Lnk page with your own assistant. Connection guides explain public access and optional account features.
+
+| Service | Platform | Official connection |
 |---|---|---|
-| [Lounge Frog for iOS](https://apps.apple.com/us/app/lounge-frog/id6820185411) | iPhone and iPad | The lounge directory as a native app ([overview](https://6767publishing.com/lounge-frog-app)) |
-| [Lounge Frog for Chrome](https://chromewebstore.google.com/detail/lounge-frog/geakkbbaekmnfljjobfccdmincldalco) | Chrome extension | Airport lounges and seat maps beside a flight search ([overview](https://6767publishing.com/lounge-frog-extension)) |
-| [SEO/GEO Frog](https://chromewebstore.google.com/detail/seogeo-frog/gelomjchfbcdggifnmebalieefihegcp) | Chrome extension | Audits SEO, structured data and AI-search readiness ([overview](https://6767publishing.com/seo-geo-frog)) |
-| [Overhead Flights](https://chromewebstore.google.com/detail/overhead-flights/epjlljgiolofjndmicfenieidpepkjbe) | Chrome extension | The aircraft nearest you on a split-flap board ([overview](https://6767publishing.com/overhead-flights)) |
-| [67 Lnk](https://67lnk.com/) | Web | Customizable link pages for creators and professionals ([example](https://67lnk.com/6767link/patrick-karsh)) |
+| [Travel Frog for ChatGPT](https://6767publishing.com/services/travel-frog-chatgpt) | ChatGPT app | [Add to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6aeccfdc83dc8191a8f116abc41813aa) |
+| [567politics for ChatGPT](https://6767publishing.com/services/567politics-chatgpt) | ChatGPT app | [Add to ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6aecd108fedc81919156df615e3948a6) |
+| [Travel Frog for Claude](https://6767publishing.com/services/travel-frog-claude) | Claude connector | [Claude directory](https://claude.ai/directory/lounge-frog) |
+| [The Frog network for AI assistants](https://6767publishing.com/services/frog-mcp) | Public MCP service | `https://public.loungefrog.com/mcp` |
+| [67 Lnk with your AI assistant](https://6767publishing.com/services/67-lnk-assistant) | Creator connector | [67 Lnk connection guide](https://67lnk.com/claude-link-in-bio) |
+
+67 Lnk also has a [complete connection guide](https://67lnk.com/ai), a [Claude setup guide](https://67lnk.com/claude-link-in-bio), and a guide to [keeping a page updated with AI](https://67lnk.com/ai-link-in-bio). These use a custom connector, with account access and publishing choices explained in the guides.
+
+<details>
+<summary>All publication-specific apps and assistant guides</summary>
+
+Each publication has its own relevant examples and service explainers. Travel pages describe the shared Travel Frog extension and Lounge Frog iOS app; they are not separate apps for each site.
+
+| Publication | Service hub | Assistant guides | Travel tools |
+|---|---|---|---|
+| Lounge Frog | [Apps & services](https://www.loungefrog.com/apps) | [ChatGPT](https://www.loungefrog.com/chatgpt) · [Claude](https://www.loungefrog.com/claude) · [MCP](https://www.loungefrog.com/ai-assistant) | [Chrome](https://www.loungefrog.com/extension) · [iOS](https://www.loungefrog.com/app) |
+| Cruises Frog | [Apps & services](https://www.cruisesfrog.com/apps) | [ChatGPT](https://www.cruisesfrog.com/chatgpt) · [Claude](https://www.cruisesfrog.com/claude) · [MCP](https://www.cruisesfrog.com/ai-assistant) | [Chrome](https://www.cruisesfrog.com/extension) · [iOS](https://www.cruisesfrog.com/app) |
+| Points Frog | [Apps & services](https://www.pointsfrog.com/apps) | [ChatGPT](https://www.pointsfrog.com/chatgpt) · [Claude](https://www.pointsfrog.com/claude) · [MCP](https://www.pointsfrog.com/ai-assistant) | [Chrome](https://www.pointsfrog.com/extension) · [iOS](https://www.pointsfrog.com/app) |
+| Seats Frog | [Apps & services](https://www.seatsfrog.com/apps) | [ChatGPT](https://www.seatsfrog.com/chatgpt) · [Claude](https://www.seatsfrog.com/claude) · [MCP](https://www.seatsfrog.com/ai-assistant) | [Chrome](https://www.seatsfrog.com/extension) · [iOS](https://www.seatsfrog.com/app) · [Overhead Flights](https://www.seatsfrog.com/overhead-flights) |
+| Stays Frog | [Apps & services](https://www.staysfrog.com/apps) | [ChatGPT](https://www.staysfrog.com/chatgpt) · [Claude](https://www.staysfrog.com/claude) · [MCP](https://www.staysfrog.com/ai-assistant) | [Chrome](https://www.staysfrog.com/extension) · [iOS](https://www.staysfrog.com/app) |
+| 567politics | [Apps & services](https://www.567politics.com/apps) | [ChatGPT](https://www.567politics.com/chatgpt) · [Claude](https://www.567politics.com/claude) · [MCP](https://www.567politics.com/ai-assistant) | — |
+| 567 Business | [Apps & services](https://www.567business.com/apps) | [ChatGPT](https://www.567business.com/chatgpt) · [Claude](https://www.567business.com/claude) · [MCP](https://www.567business.com/ai-assistant) | — |
+| 567 Movies | [Apps & services](https://www.567movies.com/apps) | [ChatGPT](https://www.567movies.com/chatgpt) · [Claude](https://www.567movies.com/claude) · [MCP](https://www.567movies.com/ai-assistant) | — |
+| Ivy Arcanas | [Apps & services](https://www.ivyarcanas.com/apps) | [ChatGPT](https://www.ivyarcanas.com/chatgpt) · [Claude](https://www.ivyarcanas.com/claude) · [MCP](https://www.ivyarcanas.com/ai-assistant) | — |
+
+</details>
 
 ### Built for other companies
+
+Client work, separate from 6767 Publishing’s owned services.
 
 | Product | Platform | Focus |
 |---|---|---|
@@ -61,3 +96,4 @@ The publications share one platform: a single Go API and PostgreSQL database beh
 ## Contact
 
 For partnership, investment and press enquiries, reach me on [LinkedIn](https://www.linkedin.com/in/patrickarsh/) or through [my contact page](https://67lnk.com/6767link/patrick-karsh). I write about product and engineering decisions on [Hashnode](https://patrickkarsh.hashnode.dev/) and [Medium](https://patrickkarsh.medium.com/).
+
