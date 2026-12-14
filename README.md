@@ -2,13 +2,15 @@
 
 **Founder of [6767 Publishing](https://6767publishing.com/), New York.**
 
+**[Browse all 19 app guides](https://github.com/flyptkarsh/flyptkarsh/tree/main/apps)** · [Websites](#websites) · [iOS and Chrome](#apps-and-browser-extensions) · [AI assistants](#ai-assistant-services)
+
 6767 Publishing operates nine specialist publications and guides, an iOS app, three Chrome extensions, AI assistant services, and 67 Lnk for creators. I lead product, architecture and engineering across the portfolio. [Explore all our services](https://6767publishing.com/services).
 
 The publications share one platform: a single Go API and PostgreSQL database behind a separate Next.js frontend for each brand. New publications launch on infrastructure that already exists, and improvements to the shared platform can reach every publication. I described the architecture in [Eight sites, one Go API](https://patrickkarsh.hashnode.dev/eight-sites-one-go-api-how-i-structure-6767-publishing).
 
 ## Portfolio
 
-[Websites](#websites) · [iOS and Chrome](#apps-and-browser-extensions) · [AI assistants](#ai-assistant-services)
+Select a product name to open its GitHub guide.
 
 ### Websites
 
